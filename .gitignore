@@ -1,0 +1,20 @@
+# Local secrets and runtime config
+shared/sso.local.php
+shared/smtp.local.php
+*.local.php
+.env
+shared/sis_runtime.json
+
+# SQLite databases, logs, uploads, and tunnel files
+database/*.sqlite
+database/*.sqlite*
+*.sqlite
+*.sqlite3
+*.db
+*.backup-*
+database/logs/
+database/uploads/
+logs/
+uploads/
+tools/PUBLIC-URL.txt
+*.log
